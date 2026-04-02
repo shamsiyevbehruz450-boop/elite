@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;600;700;800;900&amp;family=Syne:wght@400;500;600;700;800&amp;family=Space+Mono&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+      <div class="cursor" id="cursor"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+    <div class="toast" id="toast"></div>
+      <nav id="navbar">
+        <a href="#hero" class="logo">
+            <div class="logo-mark"><i class="fas fa-bolt"></i></div>
+            <div>
+                <span class="logo-text">ELITE AVTO</span>
+                <span class="logo-sub">PREMIUM SERVIS · TOSHKENT</span>
+            </div>
+        </a>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">BOSH SAHIFA</a></li>
+            <li><a href="afzalliklari.html">Afzalliklar</a></li>
+            <li><a href="xizmatlar.html">Xizmatlar</a></li>
+            <li><a href="narxlar.html">Narxlar</a></li>
+            <li><a href="jarayon.html">Jarayon</a></li>
+            <li><a href="bog'lanish.html">Bog'lanish</a></li>
+            <li><a href="tel:+998901234567" class="nav-pill">
+                <i class="fas fa-phone-alt"></i> +998 90 123 45 67
+            </a></li>
+        </ul>
+
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+    <div class="mob-menu" id="mobileMenu">
+        <a href="afzalliklari.html" onclick="closeMenu()">Afzalliklar</a>
+        <a href="xizmatlar.html" onclick="closeMenu()">Xizmatlar</a>
+        <a href="narxlar.html" onclick="closeMenu()">Narxlar</a>
+        <a href="jarayon.html" onclick="closeMenu()">Jarayon</a>
+        <a href="bog'lanish.html" onclick="closeMenu()">Bog'lanish</a>
+    </div>
+<section id="pricing" class="sec">
+    <div class="sec-inner">
+        <div class="sec-tag">2026 YIL NARXLARI</div>
+        <h2 class="sec-title">SHAFFOF <em>NARXLAR</em></h2>
+
+        <div class="price-grid">
+            <div class="price-card">
+                <span class="price-label">MOY & FILTR</span>
+                <h3 class="price-service">Moy almashtirish + Yog‘ filtri</h3>
+                <div class="price-amount">250 000 <span>so‘m</span></div>
+                <div class="price-note">Castrol, Mobil, Shell</div>
+                <div class="price-feat"><i class="fas fa-check"></i> Premium sinf moylar</div>
+                <div class="price-feat"><i class="fas fa-check"></i> Original filtrlar</div>
+                <div class="price-feat"><i class="fas fa-check"></i> Tizim tekshiruvi bepul</div>
+            </div>
+            <div class="price-card featured">
+                <span class="price-label">TORMOZ TIZIMI</span>
+                <h3 class="price-service">Kolodkalar + Disklar (to‘liq)</h3>
+                <div class="price-amount">650 000 <span>– 1 200 000</span></div>
+                <div class="price-note">Mashina modeliga qarab</div>
+                <div class="price-feat"><i class="fas fa-check"></i> Brembo / TRW qismlari</div>
+                <div class="price-feat"><i class="fas fa-check"></i> 4 g‘ildirak to‘liq</div>
+                <div class="price-feat"><i class="fas fa-check"></i> 6 oy kafolat</div>
+            </div>
+            <div class="price-card">
+                <span class="price-label">DIAGNOSTIKA</span>
+                <h3 class="price-service">To‘liq Kompyuter Diagnostikasi</h3>
+                <div class="price-amount">130 000 <span>so‘m</span></div>
+                <div class="price-note">Barcha tizimlar tekshiriladi</div>
+                <div class="price-feat"><i class="fas fa-check"></i> 20+ tizim skaneri</div>
+                <div class="price-feat"><i class="fas fa-check"></i> Batafsil hisobot</div>
+                <div class="price-feat"><i class="fas fa-check"></i> Maslahat bepul</div>
+            </div>
+            <div class="price-card">
+                <span class="price-label">SHINA XIZMATI</span>
+                <h3 class="price-service">Montaj + Balansirovka (4 dona)</h3>
+                <div class="price-amount">180 000 <span>so‘m</span></div>
+                <div class="price-note">Hunter uskunasi bilan</div>
+                <div class="price-feat"><i class="fas fa-check"></i> 4 g‘ildirak to‘liq</div>
+                <div class="price-feat"><i class="fas fa-check"></i> Geometriya tekshiruvi</div>
+            </div>
+            <div class="price-card">
+                <span class="price-label">KONDITSIONER</span>
+                <h3 class="price-service">Tozalash + Freon to‘ldirish</h3>
+                <div class="price-amount">350 000 <span>so‘mdan</span></div>
+                <div class="price-note">Antibakterial tozalash bilan</div>
+                <div class="price-feat"><i class="fas fa-check"></i> Salon filtri almashtirish</div>
+                <div class="price-feat"><i class="fas fa-check"></i> Bosim tekshiruvi</div>
+            </div>
+            <div class="price-card">
+                <span class="price-label">ELEKTR TIZIMI</span>
+                <h3 class="price-service">Elektr diagnostika + Ta'mir</h3>
+                <div class="price-amount">150 000 <span>so‘mdan</span></div>
+                <div class="price-note">Ish hajmiga qarab</div>
+                <div class="price-feat"><i class="fas fa-check"></i> Multimetr diagnostika</div>
+                <div class="price-feat"><i class="fas fa-check"></i> Sensor va sim ta'miri</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>

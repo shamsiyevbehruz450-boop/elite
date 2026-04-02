@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ELITE AVTO — Premium Avto Servis Toshkent</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;600;700;800;900&amp;family=Syne:wght@400;500;600;700;800&amp;family=Space+Mono&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+<body>
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+    <div class="toast" id="toast"></div>
+    <nav id="navbar">
+        <a href="#hero" class="logo">
+            <div class="logo-mark"><i class="fas fa-bolt"></i></div>
+            <div>
+                <span class="logo-text">ELITE AVTO</span>
+                <span class="logo-sub">PREMIUM SERVIS · TOSHKENT</span>
+            </div>
+        </a>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">BOSH SAHIFA</a></li>
+            <li><a href="afzalliklari.html">Afzalliklar</a></li>
+            <li><a href="xizmatlar.html">Xizmatlar</a></li>
+            <li><a href="narxlar.html">Narxlar</a></li>
+            <li><a href="jarayon.html">Jarayon</a></li>
+            <li><a href="bog'lanish.html">Bog'lanish</a></li>
+            <li><a href="tel:+998901234567" class="nav-pill">
+                <i class="fas fa-phone-alt"></i> +998 90 123 45 67
+            </a></li>
+        </ul>
+
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+    <div class="mob-menu" id="mobileMenu">
+        <a href="afzalliklari.html" onclick">Afzalliklar</a>
+        <a href="xizmatlar.html" onclick">Xizmatlar</a>
+        <a href="narxlar.html" onclick">Narxlar</a>
+        <a href="jarayon.html" onclick>Jarayon</a>
+        <a href="bog'lanish.html" onclick>Bog'lanish</a>
+    </div>
+<section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-grid"></div>
+    <div class="hero-content">
+        <div class="hero-eyebrow">Toshkentdagi №1 Premium Servis</div>
+        
+        <h1 class="hero-title">
+            <span class="line1">ELITE</span>
+            <span class="line2">AVTO</span>
+            <span class="line3">SERVIS</span>
+        </h1>
+        <p class="hero-sub">
+            Zamonaviy jihozlar va tajribali ustalar bilan avtomobilingizni mukammal holatga keltiramiz
+        </p>
+        <div class="hero-btns">
+            <button class="btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+                <i class="fas fa-calendar-check"></i> <a href="bog'lanish.html" style="text-decoration: none;color: black;">Uchrashuv belgilash</a>
+            </button>
+            <button class="btn-ghost" style="background-color: #00ff88;" onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'})">
+                <i class="fas fa-arrow-right" style="color: black;"></i> <a href="xizmatlar.html" style="text-decoration: none;color: black;">Xizmatlar</a>
+            </button>
+        </div>
+    </div>
+    <div class="hero-stats">
+        <div class="hero-stat">
+            <span class="num counter" data-target="2400">1500</span>
+            <span class="lbl">BAJARILGAN ISHLAR</span>
+        </div>
+        <div class="hero-stat">
+            <span class="num counter" data-target="12">5-6</span>
+            <span class="lbl">YILLIK TAJRIBA</span>
+        </div>
+        <div class="hero-stat">
+            <span class="num counter" data-target="98" data-suffix="%">100%</span>
+            <span class="lbl">MIJOZ MAMNUNIYATI</span>
+        </div>
+        <div class="hero-stat">
+            <span class="num counter" data-target="8">25</span>
+            <span class="lbl">SERTIFIKATLANGAN USTA</span>
+        </div>
+    </div>
+
+    <div class="scroll-hint">
+    
+    </div>
+</section>
+   <script src="script.js"></script>
+</body>
+</html>

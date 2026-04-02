@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;600;700;800;900&amp;family=Syne:wght@400;500;600;700;800&amp;family=Space+Mono&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+      <div class="cursor" id="cursor"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+    <div class="toast" id="toast"></div>
+      <nav id="navbar">
+        <a href="#hero" class="logo">
+            <div class="logo-mark"><i class="fas fa-bolt"></i></div>
+            <div>
+                <span class="logo-text">ELITE AVTO</span>
+                <span class="logo-sub">PREMIUM SERVIS · TOSHKENT</span>
+            </div>
+        </a>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">BOSH SAHIFA</a></li>
+            <li><a href="afzalliklari.html">Afzalliklar</a></li>
+            <li><a href="xizmatlar.html">Xizmatlar</a></li>
+            <li><a href="narxlar.html">Narxlar</a></li>
+            <li><a href="jarayon.html">Jarayon</a></li>
+            <li><a href="bog'lanish.html">Bog'lanish</a></li>
+            <li><a href="tel:+998901234567" class="nav-pill">
+                <i class="fas fa-phone-alt"></i> +998 90 123 45 67
+            </a></li>
+        </ul>
+
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+    <div class="mob-menu" id="mobileMenu">
+        <a href="afzalliklari.html" onclick="closeMenu()">Afzalliklar</a>
+        <a href="xizmatlar.html" onclick="closeMenu()">Xizmatlar</a>
+        <a href="narxlar.html" onclick="closeMenu()">Narxlar</a>
+        <a href="jarayon.html" onclick="closeMenu()">Jarayon</a>
+        <a href="bog'lanish.html" onclick="closeMenu()">Bog'lanish</a>
+    </div>
+<section id="contact" class="sec">
+    <div class="sec-inner">
+        <div class="sec-tag">24/7 QABUL</div>
+        <h2 class="sec-title">BIZ BILAN <em>BOG‘LANING</em></h2>
+
+        <div class="contact-wrap">
+            <div class="contact-info">
+                <h3>Sizni kutamiz</h3>
+                
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fas fa-location-dot"></i></div>
+                    <div>
+                        <h4>Manzil</h4>
+                        <p>Toshkent shahri, Yunusobod tumani,<br>Amir Temur shoh ko‘chasi 42-uy</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                    <div>
+                        <h4>Telefon</h4>
+                        <p><a href="tel:+998901234567">+998 90 123 45 67</a></p>
+                        <p><a href="tel:+998711234567">+998 71 123 45 67</a></p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+                    <div>
+                        <h4>WhatsApp</h4>
+                        <p><a href="https://wa.me/998901234567">+998 90 123 45 67</a></p>
+                    </div>
+                </div>
+
+                <div class="working-hours">
+                    <div class="wh-row"><span class="day">Dushanba – Juma</span><span class="time">08:00 – 20:00</span></div>
+                    <div class="wh-row"><span class="day">Shanba</span><span class="time">09:00 – 18:00</span></div>
+                    <div class="wh-row"><span class="day">Yakshanba</span><span class="time">10:00 – 16:00</span></div>
+                </div>
+            </div>
+            <div class="form-card">
+                <form id="contactForm">
+                    <div class="form-row">
+                        <div class="field">
+                            <label>Ismingiz *</label>
+                            <input type="text" id="fname" placeholder="Abdullayev Jasur" required>
+                        </div>
+                        <div class="field">
+                            <label>Telefon *</label>
+                            <input type="tel" id="fphone" placeholder="+998 90 123 45 67" required>
+                        </div>
+                    </div>
+                    <div class="field">
+                        <label>Mashina modeli</label>
+                        <input type="text" id="fcar" placeholder="Nexia 3, 2021 yil">
+                    </div>
+                    <div class="field">
+                        <label>Xizmat turi</label>
+                        <select id="fservice">
+                            <option value="">Xizmatni tanlang...</option>
+                            <option>Moy va filtr almashtirish</option>
+                            <option>Tormoz tizimi ta'miri</option>
+                            <option>Kompyuter diagnostikasi</option>
+                            <option>Konditsioner xizmati</option>
+                            <option>Shina montaji</option>
+                            <option>Elektr tizimi</option>
+                            <option>Boshqa</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label>Qo'shimcha ma'lumot</label>
+                        <textarea id="fmsg" placeholder="Muammo yoki savolingiz haqida yozing..."></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">
+                        <i class="fas fa-paper-plane"></i> Arizani yuborish
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+    
+    <!-- <form id="contactForm">
+        <input type="text" id="name" placeholder="Ismingiz" required>
+        <input type="tel" id="phone" placeholder="Telefon raqamingiz" required>
+        <input type="text" id="car" placeholder="Mashina modeli">
+        <textarea id="message" placeholder="Muammo yoki savolingiz..."></textarea>
+        <button type="submit">Yuborish</button>
+    </form> -->
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>

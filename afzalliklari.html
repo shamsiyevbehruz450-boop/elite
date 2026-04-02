@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;600;700;800;900&amp;family=Syne:wght@400;500;600;700;800&amp;family=Space+Mono&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+    <div class="toast" id="toast"></div>
+      <nav id="navbar">
+        <a href="#hero" class="logo">
+            <div class="logo-mark"><i class="fas fa-bolt"></i></div>
+            <div>
+                <span class="logo-text">ELITE AVTO</span>
+                <span class="logo-sub">PREMIUM SERVIS · TOSHKENT</span>
+            </div>
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">BOSH SAHIFA</a></li>
+            <li><a href="afzalliklari.html">Afzalliklar</a></li>
+            <li><a href="xizmatlar.html">Xizmatlar</a></li>
+            <li><a href="narxlar.html">Narxlar</a></li>
+            <li><a href="jarayon.html">Jarayon</a></li>
+            <li><a href="bog'lanish.html">Bog'lanish</a></li>
+            <li><a href="tel:+998901234567" class="nav-pill">
+                <i class="fas fa-phone-alt"></i> +998 90 123 45 67
+            </a></li>
+        </ul>
+
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+    <div class="mob-menu" id="mobileMenu">
+        <a href="afzalliklari.html" onclick="closeMenu()">Afzalliklar</a>
+        <a href="xizmatlar.html" onclick="closeMenu()">Xizmatlar</a>
+        <a href="narxlar.html" onclick="closeMenu()">Narxlar</a>
+        <a href="jarayon.html" onclick="closeMenu()">Jarayon</a>
+        <a href="bog'lanish.html" onclick="closeMenu()">Bog'lanish</a>
+    </div>
+<section id="why">
+        <div class="sec-inner">
+            <div class="sec-tag">NIMA UCHUN BIZ?</div>
+            <h2 class="sec-title" >BIZNI TANLASH <em >SABABLARI</em></h2>   
+
+            <div class="why-grid">
+                <div class="why-item">
+                    <span class="why-num">01</span>
+                    <div class="why-icon"><i class="fas fa-microchip"></i></div>
+                    <h3>Zamonaviy diagnostika</h3>
+                    <p>Bosch va Snap-on skanerlar bilan har qanday muammoni tez va aniq aniqlaymiz.</p>
+                </div>
+                <div class="why-item">
+                    <span class="why-num">02</span>
+                    <div class="why-icon"><i class="fas fa-user-shield"></i></div>
+                    <h3>Sertifikatlangan ustalar</h3>
+                    <p>10+ yillik tajribaga ega, xalqaro malaka oshirgan mutaxassislar.</p>
+                </div>
+                <div class="why-item">
+                    <span class="why-num">03</span>
+                    <div class="why-icon"><i class="fas fa-stopwatch"></i></div>
+                    <h3>Kafolatlangan muddatlar</h3>
+                    <p>Va'da qilingan vaqtda topshirish. Kechikish bo‘lsa — chegirma.</p>
+                </div>
+                <div class="why-item">
+                    <span class="why-num">04</span>
+                    <div class="why-icon"><i class="fas fa-medal"></i></div>
+                    <h3>6 oylik kafolat</h3>
+                    <p>Barcha ish va qismlarga 6 oy yozma kafolat beriladi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>

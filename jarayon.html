@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;600;700;800;900&amp;family=Syne:wght@400;500;600;700;800&amp;family=Space+Mono&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+      <div class="cursor" id="cursor"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+    <div class="toast" id="toast"></div>
+      <nav id="navbar">
+        <a href="#hero" class="logo">
+            <div class="logo-mark"><i class="fas fa-bolt"></i></div>
+            <div>
+                <span class="logo-text">ELITE AVTO</span>
+                <span class="logo-sub">PREMIUM SERVIS · TOSHKENT</span>
+            </div>
+        </a>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">BOSH SAHIFA</a></li>
+            <li><a href="afzalliklari.html">Afzalliklar</a></li>
+            <li><a href="xizmatlar.html">Xizmatlar</a></li>
+            <li><a href="narxlar.html">Narxlar</a></li>
+            <li><a href="jarayon.html">Jarayon</a></li>
+            <li><a href="bog'lanish.html">Bog'lanish</a></li>
+            <li><a href="tel:+998901234567" class="nav-pill">
+                <i class="fas fa-phone-alt"></i> +998 90 123 45 67
+            </a></li>
+        </ul>
+
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+    <div class="mob-menu" id="mobileMenu">
+        <a href="afzalliklari.html" onclick="closeMenu()">Afzalliklar</a>
+        <a href="xizmatlar.html" onclick="closeMenu()">Xizmatlar</a>
+        <a href="narxlar.html" onclick="closeMenu()">Narxlar</a>
+        <a href="jarayon.html" onclick="closeMenu()">Jarayon</a>
+        <a href="bog'lanish.html" onclick="closeMenu()">Bog'lanish</a>
+    </div>
+<section id="process" class="sec">
+    <div class="sec-inner">
+        <div class="sec-tag">QANDAY ISHLAYMIZ?</div>
+        <h2 class="sec-title">ODDIY <em>JARAYON</em></h2>
+
+        <div class="steps">
+            <div class="step">
+                <div class="step-num">01</div>
+                <h4>Murojaat qiling</h4>
+                <p>Telefon, WhatsApp yoki saytdagi forma orqali bog‘laning</p>
+            </div>
+            <div class="step">
+                <div class="step-num">02</div>
+                <h4>Diagnostika</h4>
+                <p>Professional skaner bilan to‘liq tekshiruv va muammoni aniqlaymiz</p>
+            </div>
+            <div class="step">
+                <div class="step-num">03</div>
+                <h4>Narx tasdiqlanadi</h4>
+                <p>Aniq narx va muddatni kelishib, sizdan ruxsat so‘raymiz</p>
+            </div>
+            <div class="step">
+                <div class="step-num">04</div>
+                <h4>Tayyor!</h4>
+                <p>Kafolat hujjati bilan mashinangizni qabul qilib olasiz</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
